@@ -8,7 +8,7 @@ public class Player {
     private boolean bankrupt;
 
     public Player(String name, int startingMoney) {
-        this.name = this.name.toUpperCase();       
+        this.name = name.toUpperCase();       
         this.money = startingMoney;
         this.position = 0;
         this.bankrupt = false;
